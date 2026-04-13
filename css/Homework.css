@@ -1,0 +1,95 @@
+@charset "UTF-8";
+/* CSS Document */
+
+html body{
+    background-color: rgba(245,245,245, 1.00);
+}
+.purple-col{
+    background-color: palegoldenrod;
+    color: white;
+}
+
+.red-col{
+    background-color: orange;
+    color: white;
+}
+
+.green-col{
+    background-color: lightgreen;
+    color: white;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+ .bg-body-tertiary {
+     background-color: rgba(75,75,75, 1.00)!important;
+ }
+.nav-link{
+    color: rgba(200, 200, 200, 1.00)!important;
+}
+.nav-link:hover{
+    color:#fff !important;
+}
+.navbar-brand{
+    color: #fff !important;
+}
+.active{
+    color: #fff !important;
+}
+.navbar-toggler{
+    filter: invert(100%);
+}
+h1{
+    font-size: 1.802em;
+    font-weight: 700;;
+}
+h2{
+    font-size: 1.602em;
+    font-weight: 700;
+}
+h3{
+    font-size: 1.4243m;
+    font-weight: 700;
+}
+h4{
+    font-size: 1.266em;
+    font-weight: 400;
+}
+p{
+
+    font-weight: 400;
+}
+.footer-cy{
+    text-align: center;
+}
+.btn-primary{
+    background-color: rgb(0, 183, 195);
+    border: powderblue;
+}
+.btn-primary:hover{
+    background-color: rgb(0,133,139);
+    border: powderblue;
+    color: black;
+}
+.carousel-padding{
+    padding-left: 125px;
+    padding-right: 125px;
+    color: black;
+
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    background-color: rgb(0,113,139);
+}
+.col-lg-9{
+    color: black;
+ }
